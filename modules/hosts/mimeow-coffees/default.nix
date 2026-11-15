@@ -19,7 +19,7 @@
         hardware._.thunderbolt
         network
         network._.networkmanager
-        network._.throne
+        network._.sing-box
         nix
         security
         security._.gnupg
