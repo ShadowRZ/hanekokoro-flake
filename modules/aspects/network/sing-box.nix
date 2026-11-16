@@ -17,9 +17,8 @@
           dns = {
             servers = [
               {
-                type = "udp";
+                type = "local";
                 tag = "dns-direct";
-                server = "223.5.5.5";
               }
               {
                 type = "https";
