@@ -48,7 +48,7 @@
             ];
 
             final = "dns-remote";
-            strategy = "prefer_ipv4";
+            strategy = "ipv4_only";
           };
 
           inbounds = [
@@ -144,6 +144,14 @@
               };
             }
           ];
+
+          experimental = {
+            cache_file = {
+              enabled = true;
+              path = "/var/lib/sing-box/cache.db";
+              store_dns = true;
+            };
+          };
         }
       );
 
@@ -189,5 +197,7 @@
           ExecStartPre = [ "${preStart}" ];
         };
       };
+
+      hanekokoro.nixos.preservation.directories = [ "/var/lib/sing-box/" ];
     };
 }
