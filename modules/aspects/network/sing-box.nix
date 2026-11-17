@@ -48,6 +48,7 @@
             ];
 
             final = "dns-remote";
+            strategy = "prefer_ipv4";
           };
 
           inbounds = [
