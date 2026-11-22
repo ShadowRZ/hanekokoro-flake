@@ -23,8 +23,7 @@
               {
                 type = "https";
                 tag = "dns-remote";
-                server = "dns.google";
-                domain_resolver = "dns-direct";
+                server = "1.1.1.1";
                 detour = "proxy";
               }
             ];
