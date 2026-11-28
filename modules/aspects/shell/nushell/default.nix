@@ -37,8 +37,8 @@
               git-aliases = pkgs.fetchFromGitHub {
                 owner = "KamilKleina";
                 repo = "git-aliases.nu";
-                rev = "109cc6159fb2ff040aadb256971170b164ed1fc2";
-                hash = "sha256-YbT5JMM1xzR4Vc8s8Z998d53mPdKfPDNDypglLHso5E=";
+                rev = "4786e8ba87a68950be816c21c11dbe38a1bca4ca";
+                hash = "sha256-5UEZp5I+8QMB35m50uzyo7Swj2N/n30jypmSj48vMEw=";
               };
             in
             ''
