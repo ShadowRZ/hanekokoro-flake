@@ -49,9 +49,8 @@
             cntr
             dix
             hugo # Hugo
-            nh
-            nix-output-monitor
             nix-tree
+            rom
             # keep-sorted end
           ];
 
