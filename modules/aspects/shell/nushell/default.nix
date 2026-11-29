@@ -13,6 +13,8 @@
         ...
       }:
       {
+        programs.carapace.enableNushellIntegration = lib.mkForce false;
+
         programs.nushell = {
           enable = true;
           loadSessionVariables = true;
@@ -45,6 +47,37 @@
               overlay use ${git-aliases}/git-aliases.nu
 
               source ${./config.nu}
+
+              let fish_completer = {|place|
+                  ^${lib.getExe pkgs.fish} --command $"complete '--do-complete=($place.command | str replace --all "'" "\\'" | str join ' ')'"
+                  | from tsv --flexible --noheaders
+                  | rename value description
+                  | update value {|row|
+                    let value = $row.value
+                    let need_quote = ['\' ',' '[' ']' '(' ')' ' ' '\t' "'" '"' "`"] | any {$in in $value}
+                    if ($need_quote and ($value | path exists)) {
+                      let expanded_path = if ($value starts-with '~') {$value | path expand --no-symlink} else {$value}
+                      $'"($expanded_path | str replace --all "\"" "\\\"")"'
+                    } else {$value}
+                  }
+              }
+
+              let carapace_completer = {|place|
+                  CARAPACE_LENIENT=1 ^${lib.getExe config.programs.carapace.finalPackage} $place.command.0 nushell ...$place.command | from json
+              }
+
+              # This completer will use carapace by default
+              let external_completer = {|place|
+                  match $place.command.0 {
+                      # carapace completions are incorrect for nu
+                      nu => $fish_completer
+                      # fish completes commits and branch names in a nicer way
+                      git => $fish_completer
+                      _ => $carapace_completer
+                  } | do $in $place
+              }
+
+              $env.config.completions.external.completer = $external_completer
             '';
           shellAliases = {
             ls = lib.mkForce "ls";

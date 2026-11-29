@@ -11,9 +11,8 @@
         ];
       };
     };
-    homeManager = _: {
+    homeManager = { pkgs, ... }: {
       programs.aria2.enable = true;
-      programs.carapace.enable = true;
       programs.ripgrep.enable = true;
       programs.jq.enable = true;
       programs.fd.enable = true;
@@ -32,6 +31,19 @@
         ll = "ls -l";
         l = "ll -A";
         la = "ls -a";
+      };
+
+      programs.carapace = {
+        enable = true;
+        environment = {
+          CARAPACE_BRIDGES = "zsh,fish,bash";
+          CARAPACE_MATCH = true;
+        };
+        extraPackages = [
+          pkgs.zsh
+          pkgs.fish
+          pkgs.bashInteractive
+        ];
       };
     };
   };
