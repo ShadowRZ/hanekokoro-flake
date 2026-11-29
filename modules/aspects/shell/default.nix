@@ -10,6 +10,15 @@
           ".config/nushell/history.txt"
         ];
       };
+
+      environment.pathsToLink = [
+        # Fish completions
+        "/share/fish/vendor_completions.d"
+        # Zsh
+        "/share/zsh"
+        # Bash
+        "/share/bash-completion"
+      ];
     };
     homeManager = { pkgs, ... }: {
       programs.aria2.enable = true;
