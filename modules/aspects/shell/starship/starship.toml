@@ -147,6 +147,9 @@ style = "bold mauve"
 renamed = "r"
 deleted = "x"
 
+[jj_metrics]
+format = '( [+$added]($added_style))( [-$deleted]($deleted_style))'
+
 ## VCS: Git
 
 [git_branch]
@@ -176,6 +179,9 @@ diverged = "⇕⇡${ahead_count}⇣${behind_count}"
 behind = "⇣${count}"
 renamed = "r"
 deleted = "x"
+
+[git_metrics]
+format = '( [+$added]($added_style))( [-$deleted]($deleted_style))'
 
 [username]
 format = "[▢ $user]($style) "
