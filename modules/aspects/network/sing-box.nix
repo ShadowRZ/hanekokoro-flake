@@ -23,7 +23,8 @@
               {
                 type = "https";
                 tag = "dns-remote";
-                server = "1.1.1.1";
+                server = "dns.google";
+                domain_resolver = "dns-direct";
                 detour = "proxy";
               }
             ];
@@ -47,7 +48,6 @@
             ];
 
             final = "dns-remote";
-            strategy = "ipv4_only";
           };
 
           inbounds = [
@@ -130,21 +130,14 @@
             default_domain_resolver = "dns-direct";
           };
 
-          services = [
-            {
-              type = "api";
-              tag = "api";
-              listen = "127.0.0.1";
-              listen_port = 9090;
-
-              dashboard = {
-                enabled = true;
-                path = "${pkgs.sing-box-dashboard}";
-              };
-            }
-          ];
-
           experimental = {
+            clash_api = {
+              external_controller = "127.0.0.1:9090";
+              external_ui = "${pkgs.metacubexd}";
+              default_mode = "Rule";
+              access_control_allow_origin = [ "http://127.0.0.1:9090" ];
+            };
+
             cache_file = {
               enabled = true;
               path = "/var/lib/sing-box/cache.db";
