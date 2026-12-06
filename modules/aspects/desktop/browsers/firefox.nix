@@ -122,8 +122,6 @@
                 tranquility-1
                 # https://addons.mozilla.org/firefox/addon/ublock-origin-upstream/
                 ublock-origin-upstream
-                # https://addons.mozilla.org/firefox/addon/vimium/
-                vimium
                 # https://addons.mozilla.org/firefox/addon/violentmonkey/
                 violentmonkey
                 # https://addons.mozilla.org/firefox/addon/vue-js-devtools/
