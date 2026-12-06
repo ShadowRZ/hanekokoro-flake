@@ -46,6 +46,7 @@
 
           packages = with pkgs; [
             # keep-sorted start
+            canokey-manager
             cntr
             dix
             hugo # Hugo
