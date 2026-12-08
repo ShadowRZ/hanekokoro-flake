@@ -105,8 +105,6 @@
         imports = [
           config.flake.modules.nixvim.default
         ];
-
-        package = inputs.neovim-overlay.packages.${system}.default;
       };
     };
 }

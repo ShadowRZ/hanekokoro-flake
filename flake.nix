@@ -53,13 +53,6 @@
         rust-overlay.follows = "rust-overlay";
       };
     };
-    neovim-overlay = {
-      url = "github:nix-community/neovim-nightly-overlay";
-      inputs = {
-        flake-parts.follows = "flake-parts";
-        nixpkgs.follows = "nixpkgs";
-      };
-    };
     niri = {
       url = "github:niri-wm/niri";
       inputs = {

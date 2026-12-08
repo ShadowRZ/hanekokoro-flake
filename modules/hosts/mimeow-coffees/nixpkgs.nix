@@ -9,7 +9,6 @@
         inputs.blender-bin.overlays.scoped
         inputs.emacs-overlay.overlays.default
         inputs.firefox-addons.overlays.default
-        inputs.neovim-overlay.overlays.default
         inputs.niri.overlays.default
         inputs.nix-indexdb.overlays.nix-index
         inputs.shadowrz.overlays.default
