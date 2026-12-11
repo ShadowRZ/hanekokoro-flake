@@ -38,6 +38,10 @@
               git_protocol = "ssh";
               version = "1";
             };
+            extensions = [
+              pkgs.gh-stack
+              pkgs.gh-actions-lock
+            ];
           };
           ### Jujutsu
           jujutsu = {
