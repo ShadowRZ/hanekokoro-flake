@@ -30,6 +30,7 @@
           ".m2"
           ".mitmproxy"
           ".renpy"
+          ".rustup"
         ];
         files = [ ".npmrc" ];
       };
