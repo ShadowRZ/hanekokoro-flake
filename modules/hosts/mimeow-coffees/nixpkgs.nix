@@ -7,6 +7,7 @@
       overlays = [
         # keep-sorted start
         inputs.blender-bin.overlays.scoped
+        inputs.crychic.overlays.default
         inputs.emacs-overlay.overlays.default
         inputs.firefox-addons.overlays.default
         inputs.niri.overlays.default

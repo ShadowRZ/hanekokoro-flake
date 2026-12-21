@@ -24,6 +24,14 @@
     crane = {
       url = "github:ipetkov/crane";
     };
+    crychic = {
+      url = "github:crychic-dev/crychic";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        nixpkgs.follows = "nixpkgs";
+        systems.follows = "systems";
+      };
+    };
     disko = {
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "";
@@ -104,10 +112,12 @@
   nixConfig = {
     extra-substituters = [
       "https://shadowrz.cachix.org"
+      "https://crychic.cachix.org"
       "https://nix-community.cachix.org"
     ];
     extra-trusted-public-keys = [
       # keep-sorted start
+      "crychic.cachix.org-1:4m+TnbPI+CZ0NxH4elwl8YWX/9HdtwnvxgDVUdrw0cI="
       "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
       "shadowrz.cachix.org-1:I+6FCWMtdGmN8zYVncKdys/LVsLkCMWO3tfXbwQPTU0="
       # keep-sorted end

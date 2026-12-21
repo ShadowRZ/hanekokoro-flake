@@ -16,6 +16,7 @@
         packages = with pkgs; [
           # keep-sorted start
           abiword
+          crychic
           d-spy # D-Spy
           fractal
           gimp3 # GIMP 3
@@ -41,6 +42,7 @@
         ".config/blender"
         ".config/borg"
         ".config/chromium"
+        ".config/crychic.moe"
         ".config/dconf"
         ".config/godot"
         ".config/inkscape"
@@ -51,6 +53,7 @@
         ".local/share/fractal"
         ".local/share/godot"
         ".local/share/pki"
+        ".local/state/crychic.moe"
         "Desktop"
         "Documents"
         "Downloads"

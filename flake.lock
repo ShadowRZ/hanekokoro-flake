@@ -57,6 +57,32 @@
         "type": "github"
       }
     },
+    "crychic": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "systems": [
+          "systems"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797802945,
+        "narHash": "sha256-51bZivLY6IIvnQ5FWQpM3hrWV5x5RPVAzglWLkvSy4w=",
+        "owner": "crychic-dev",
+        "repo": "crychic",
+        "rev": "2b0258d104a13a0b6a40bb3763fa0e5515a684c0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "crychic-dev",
+        "repo": "crychic",
+        "type": "github"
+      }
+    },
     "disko": {
       "inputs": {
         "nixpkgs": []
@@ -294,6 +320,7 @@
         "blender-bin": "blender-bin",
         "catppuccin-nix": "catppuccin-nix",
         "crane": "crane",
+        "crychic": "crychic",
         "disko": "disko",
         "emacs-overlay": "emacs-overlay",
         "firefox-addons": "firefox-addons",
