@@ -49,6 +49,7 @@
         ".config/pika-backup"
         ".config/quodlibet"
         ".local/share/applications"
+        ".local/share/crychic.moe"
         ".local/share/fonts"
         ".local/share/fractal"
         ".local/share/godot"
