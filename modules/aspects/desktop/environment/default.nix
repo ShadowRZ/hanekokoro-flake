@@ -22,7 +22,7 @@
           gimp3 # GIMP 3
           gnumeric
           inkscape # Inkscape
-          nix-kotone.blender-bin.blender_5_2 # Blender 5.2.* (Binary)
+          nix-kotone.blender-bin.blender_5_3 # Blender 5.3.* (Binary)
           pika-backup
           # keep-sorted end
         ];
