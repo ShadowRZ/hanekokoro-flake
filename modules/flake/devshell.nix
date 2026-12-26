@@ -26,7 +26,7 @@
           pkgs.deadnix
           pkgs.just
           pkgs.keep-sorted
-          pkgs.nixd
+          #pkgs.nixd
           pkgs.nixfmt
           pkgs.statix
           # keep-sorted end

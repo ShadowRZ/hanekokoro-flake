@@ -18,7 +18,7 @@
     homeManager = { pkgs, ... }: {
       home.packages = [
         pkgs.openpgp-card-tools
-        pkgs.sequoia-sq
+        #pkgs.sequoia-sq
       ];
     };
   };
