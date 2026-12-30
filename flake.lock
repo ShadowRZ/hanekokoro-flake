@@ -220,26 +220,6 @@
         "type": "github"
       }
     },
-    "niri": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1798475866,
-        "narHash": "sha256-gbKgbsXiACEQQ1cqUBHCW8TIKU1BEzsU+4UY0TLFK5E=",
-        "owner": "niri-wm",
-        "repo": "niri",
-        "rev": "3a0642fb493f66083c593bc0ec578437168b7550",
-        "type": "github"
-      },
-      "original": {
-        "owner": "niri-wm",
-        "repo": "niri",
-        "type": "github"
-      }
-    },
     "nix-indexdb": {
       "inputs": {
         "nixpkgs": []
@@ -328,7 +308,6 @@
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
-        "niri": "niri",
         "nix-indexdb": "nix-indexdb",
         "nixpkgs": "nixpkgs",
         "nixvim": "nixvim",

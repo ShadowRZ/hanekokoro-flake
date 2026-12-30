@@ -61,12 +61,6 @@
         rust-overlay.follows = "rust-overlay";
       };
     };
-    niri = {
-      url = "github:niri-wm/niri";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-      };
-    };
     nix-indexdb = {
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "";

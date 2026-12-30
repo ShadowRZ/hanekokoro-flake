@@ -10,7 +10,6 @@
         inputs.crychic.overlays.default
         inputs.emacs-overlay.overlays.default
         inputs.firefox-addons.overlays.default
-        inputs.niri.overlays.default
         inputs.nix-indexdb.overlays.nix-index
         inputs.shadowrz.overlays.default
         # keep-sorted end
